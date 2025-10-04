@@ -1,0 +1,11 @@
+{
+  "api": {
+    "baseUrl": "https://script.google.com/macros/s/AKfycby5oxJZpEUNjIF6Vv4i2fBbA9X53GOgOM-tAqhfiVVXIinUo6nrBMz_30PJssvhbjR-bw/exec",
+    "paramName": "consulta"
+  },
+  "dataset": "tareas",
+  "branding": {
+    "title": "Bitácora de tareas académicas — Laura Sánchez",
+    "subtitle": "Hoja “Tareas académicas” · Registros en “Bitácora tareas”"
+  }
+}
